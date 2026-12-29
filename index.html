@@ -15,7 +15,7 @@
 <style>
 :root{--green:#173c3a;--green2:#244c48;--cream:#f5f0e9;--pink:#e8bfc2;--wine:#a52c42;--ink:#262b28;--muted:#77766f;--line:#d9d0c5;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ded7ce;padding:0 max(24px,calc((100vw - 1180px)/2));position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}.brand{display:flex;align-items:center;gap:12px}.brand-mark{font:42px var(--serif);letter-spacing:-5px;border-right:1px solid #ffffff80;padding-right:15px}.brand-name{font-size:12px;letter-spacing:3px;font-weight:700}.brand-name small{display:block;font-size:8px;letter-spacing:2.3px;font-weight:500;margin-top:4px}.nav{display:flex;gap:32px;font-size:11px;letter-spacing:1px}.nav a:hover{color:var(--pink)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:15px 20px;background:var(--pink);color:var(--green);font-size:10px;letter-spacing:1px;text-transform:uppercase;font-weight:700;border:1px solid var(--pink);transition:.25s}.btn:hover{background:#f5dadd;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--green);border-color:var(--green)}.hero{min-height:760px;background:linear-gradient(90deg,rgba(11,37,35,.86),rgba(11,37,35,.42)),linear-gradient(135deg,#315b55,#173c3a 54%,#76574f);color:#fff;position:relative;display:flex;align-items:center;overflow:hidden}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 76% 42%,#e8bfc230,transparent 36%),repeating-linear-gradient(125deg,transparent 0 120px,#ffffff08 121px 122px);pointer-events:none}.hero-content{position:relative;z-index:1;padding:145px 0 90px;display:grid;grid-template-columns:1.1fr .72fr;gap:70px;align-items:center}.eyebrow{font-size:9px;letter-spacing:2.6px;text-transform:uppercase;color:var(--pink);display:flex;gap:12px;align-items:center}.eyebrow:before{content:"";width:25px;height:1px;background:currentColor}.hero h1{font:clamp(56px,7vw,92px)/.99 var(--serif);font-weight:500;letter-spacing:-3px;margin:30px 0 22px;max-width:720px}.hero h1 em{color:var(--pink);font-weight:500}.hero p{font-size:14px;line-height:1.9;color:#f2eae1;max-width:460px}.actions{display:flex;gap:24px;align-items:center;margin-top:34px}.text-link{font-size:10px;letter-spacing:1px;text-transform:uppercase;border-bottom:1px solid #fff8;padding:13px 0}.place{font-size:9px;letter-spacing:2px;margin-top:60px;color:#e6d8cd}.map-card{background:var(--cream);color:var(--green);padding:13px;box-shadow:0 20px 70px #0003;transform:translateY(45px)}.map-head{display:flex;justify-content:space-between;align-items:center;padding:12px 9px 17px}.map-head small{font-size:8px;letter-spacing:2px;color:var(--wine)}.map-head strong{font:24px var(--serif);display:block;margin-top:5px}.map-card iframe{width:100%;height:245px;border:0;filter:saturate(.65)}.map-foot{display:flex;justify-content:space-between;padding:13px 9px 5px;font-size:9px;letter-spacing:.6px}.map-foot a{color:var(--wine)}.ribbon{background:var(--pink);color:var(--green);padding:25px 0;text-align:center}.ribbon p{font:clamp(23px,3vw,34px) var(--serif);margin:0}.ribbon em{color:var(--wine)}section.pad{padding:105px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:45px}.kicker{font-size:9px;letter-spacing:2px;color:var(--wine)}h2{font:clamp(42px,5vw,64px)/1.05 var(--serif);font-weight:500;letter-spacing:-1.5px;margin:17px 0 0}h2 em{color:var(--wine)}.section-top>p{max-width:310px;color:var(--muted);font-size:12px;line-height:1.8;margin:0 0 5px}.services{background:#eee8df}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:#f9f5ef}.service-visual{height:280px;position:relative;overflow:hidden;background:linear-gradient(145deg,#d8b8b1,#6d3c43)}.service:nth-child(2) .service-visual{background:linear-gradient(145deg,#c8b3a0,#3d5550)}.service:nth-child(3) .service-visual{background:linear-gradient(145deg,#d7c2a7,#876a61)}.service-visual:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#fff5 0,transparent 55%),linear-gradient(0deg,#172d2a55,transparent 65%)}.service-visual span{position:absolute;bottom:18px;left:20px;color:white;font:italic 26px var(--serif);z-index:1}.service-copy{padding:25px 25px 28px}.service-copy small{font-size:8px;letter-spacing:1.8px;color:var(--wine)}.service-copy h3{font:31px/1.05 var(--serif);font-weight:500;margin:12px 0}.service-copy p{font-size:11px;line-height:1.8;color:var(--muted);min-height:80px}.service-copy a{display:inline-block;border-bottom:1px solid var(--wine);padding:10px 0;color:var(--wine);font-size:9px;letter-spacing:1px;text-transform:uppercase}.gallery-grid{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:230px 230px;gap:15px}.gallery-tile{background:linear-gradient(135deg,#244c48,#a98273);position:relative;overflow:hidden}.gallery-tile:nth-child(2){background:linear-gradient(135deg,#e5c6c6,#9d7771)}.gallery-tile:nth-child(3){background:linear-gradient(135deg,#c9b6a2,#5b7770)}.gallery-tile:first-child{grid-row:span 2}.gallery-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#102d2b80,transparent 55%)}.gallery-tile span{position:absolute;z-index:1;bottom:20px;left:22px;color:#fff;font:italic 25px var(--serif)}.gallery-note{font-size:10px;color:var(--muted);margin-top:17px}.experience{background:#e9e1d7}.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.experience-art{min-height:460px;background:linear-gradient(140deg,#173c3a,#56756c 48%,#e8bfc2);position:relative;overflow:hidden}.experience-art:after{content:"AMORICA";position:absolute;bottom:24px;right:24px;color:#fff9;font-size:12px;letter-spacing:6px}.experience-copy p{color:var(--muted);font-size:13px;line-height:2;max-width:470px}.experience-copy .btn{margin-top:20px}.location-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}.location-copy p{font-size:13px;line-height:1.9;color:var(--muted)}.location-map iframe{width:100%;height:360px;border:0}.final{background:var(--green);color:white;text-align:center;padding:90px 20px}.final .eyebrow{justify-content:center}.final h2{font-size:clamp(42px,6vw,70px);margin:24px auto;max-width:700px}.final h2 em{color:var(--pink)}.final p{font-size:12px;color:#d7e0d8;margin-bottom:28px}.footer{background:#102d2b;color:#d5ded7;padding:38px 0}.footer-inner{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer .brand-mark{font-size:34px}.footer small{font-size:9px;color:#aab9ae}.float{position:fixed;z-index:9;right:22px;bottom:22px;background:var(--pink);color:var(--green);padding:15px 20px;border-radius:50px;font-size:10px;font-weight:700;box-shadow:0 8px 25px #0003}.menu{display:none;background:none;border:0;color:white;font-size:24px}@media(max-width:800px){.header{height:70px}.nav,.header>.btn{display:none}.menu{display:block}.hero{min-height:0}.hero-content{display:flex;flex-direction:column;align-items:stretch;gap:35px;padding:135px 0 75px}.hero h1{font-size:clamp(53px,13vw,75px)}.hero p{font-size:13px}.actions{align-items:flex-start;flex-direction:column;gap:12px}.place{margin-top:32px}.map-card{transform:none;max-width:470px;width:100%;align-self:flex-end}.map-card iframe{height:180px}section.pad{padding:75px 0}.section-top{display:block;margin-bottom:30px}.section-top>p{margin-top:18px}.service-grid{grid-template-columns:1fr;gap:14px}.service{display:grid;grid-template-columns:.8fr 1.2fr}.service-visual{height:100%;min-height:280px}.service-copy{padding:20px 15px}.service-copy h3{font-size:25px}.service-copy p{min-height:0}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px}.gallery-tile:first-child{grid-row:span 2}.experience-grid,.location-grid{grid-template-columns:1fr;gap:30px}.experience-art{min-height:340px}.footer-inner{align-items:flex-start;flex-direction:column}}@media(max-width:440px){.wrap{width:calc(100% - 34px)}.brand-mark{font-size:35px}.brand-name{font-size:10px}.service{grid-template-columns:.75fr 1.25fr}.service-visual{min-height:300px}.service-copy{padding:17px 12px}.service-copy h3{font-size:22px}.service-copy p{font-size:10px}.gallery-grid{grid-template-rows:180px 150px}.float{right:12px;bottom:12px;padding:13px 16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-/* Hero editorial: smaller architectural typography, photographic fade slider */
+/* Hero editorial: smaller architectural typography, photographic fade slider */\n.hero-media{z-index:0}.hero-shade{z-index:1}.hero-content{z-index:2}.hero-slider-bar{z-index:3}
 .hero{min-height:700px;height:min(790px,calc(100svh - 82px));background:#173c3a;isolation:isolate;display:flex;align-items:center;overflow:hidden}
 .hero-media,.hero-shade{position:absolute;inset:0}
 .hero-media{z-index:-2;overflow:hidden;background:#173c3a}
@@ -66,8 +66,8 @@ h2{font-size:clamp(38px,4.2vw,55px);letter-spacing:-1.2px}
 <main>
 <section class="hero" id="inicio">
   <div class="hero-media" aria-hidden="true">
-    <img class="hero-slide is-active" src="/assets/amorica-space.webp" alt="" fetchpriority="high">
-    <img class="hero-slide" src="/assets/amorica-atmosphere.webp" alt="" loading="lazy">
+    <img class="hero-slide is-active" src="/assets/amorica-space.webp" data-fallback="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=2000&q=88" alt="" fetchpriority="high">
+    <img class="hero-slide" src="/assets/amorica-atmosphere.webp" data-fallback="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=88" alt="" loading="lazy">
   </div>
   <div class="hero-shade"></div>
   <div class="wrap hero-content">
@@ -109,6 +109,53 @@ h2{font-size:clamp(38px,4.2vw,55px);letter-spacing:-1.2px}
 </main><footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-mark">A.</span><span class="brand-name">AMORICA<small>BEAUTY EXPRESS</small></span></a><small>Fortaleza, 1286 · Itapuã · Vila Velha — ES</small><small><a href="https://www.instagram.com/amorica_beauty_express/" target="_blank" rel="noopener">Instagram ↗</a></small></div></footer>
 <a class="float contact" data-msg="Olá! Gostaria de agendar um horário na Amorica Beauty Express.">Consultar horário ↗</a>
 <script>
-(()=>{const instagram="https://www.instagram.com/amorica_beauty_express/";const whatsapp="";document.querySelectorAll(".contact").forEach(a=>{const msg=a.dataset.msg||"Olá! Gostaria de informações sobre a Amorica Beauty Express.";a.href=whatsapp?"https://wa.me/"+whatsapp+"?text="+encodeURIComponent(msg):instagram;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label",whatsapp?"Agendar pelo WhatsApp":"Consultar pelo Instagram")});const menu=document.querySelector(".menu"),nav=document.querySelector(".nav");menu?.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")!=="true";menu.setAttribute("aria-expanded",String(open));nav.style.cssText=open?"display:flex;position:absolute;top:70px;left:0;right:0;background:#173c3a;padding:22px;flex-direction:column;gap:20px":"display:none"});})();
+(()=>{
+ const instagram="https://www.instagram.com/amorica_beauty_express/";
+ const whatsapp="";
+ document.querySelectorAll(".contact").forEach(a=>{
+   const msg=a.dataset.msg||"Olá! Gostaria de informações sobre a Amorica Beauty Express.";
+   a.href=whatsapp?"https://wa.me/"+whatsapp+"?text="+encodeURIComponent(msg):instagram;
+   a.target="_blank";a.rel="noopener noreferrer";
+   a.setAttribute("aria-label",whatsapp?"Agendar pelo WhatsApp":"Consultar pelo Instagram");
+ });
+ const menu=document.querySelector(".menu"),nav=document.querySelector(".nav");
+ menu?.addEventListener("click",()=>{
+   const open=menu.getAttribute("aria-expanded")!=="true";
+   menu.setAttribute("aria-expanded",String(open));
+   nav.style.cssText=open?"display:flex;position:absolute;top:70px;left:0;right:0;background:#173c3a;padding:22px;flex-direction:column;gap:20px":"display:none";
+ });
+ // Hero cross-fade slider: timed playback plus manual controls.
+ const slides=[...document.querySelectorAll(".hero-slide")];
+ const count=document.querySelector("#hero-slide-count");
+ const title=document.querySelector("#hero-title");
+ const description=document.querySelector("#hero-description");
+ const copy=[
+   {title:"Seu momento de beleza<br><em>começa aqui.</em>",description:"Unhas, cílios e sobrancelhas. Um espaço para cuidar de você e realçar o que já é naturalmente seu."},
+   {title:"Beleza com personalidade<br><em>e cuidado.</em>",description:"Uma atmosfera acolhedora, detalhes botânicos e um momento especial para você desacelerar e se cuidar."}
+ ];
+ let current=0,timer=null;
+ function showSlide(index){
+   if(!slides.length)return;
+   current=(index+slides.length)%slides.length;
+   slides.forEach((slide,i)=>slide.classList.toggle("is-active",i===current));
+   if(title)title.innerHTML=copy[current].title;
+   if(description)description.textContent=copy[current].description;
+   if(count)count.textContent=String(current+1).padStart(2,"0")+" / "+String(slides.length).padStart(2,"0");
+ }
+ function startAutoplay(){
+   clearInterval(timer);
+   if(slides.length>1&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+     timer=setInterval(()=>showSlide(current+1),6500);
+   }
+ }
+ document.querySelector("#hero-next")?.addEventListener("click",()=>{showSlide(current+1);startAutoplay();});
+ document.querySelector("#hero-prev")?.addEventListener("click",()=>{showSlide(current-1);startAutoplay();});
+ document.addEventListener("visibilitychange",()=>document.hidden?clearInterval(timer):startAutoplay());
+ // Local brand photos take priority; remote fallbacks keep the composition complete until assets are committed.
+ document.querySelectorAll("img[data-fallback]").forEach(img=>{
+   img.addEventListener("error",()=>{if(img.dataset.fallback){img.src=img.dataset.fallback;delete img.dataset.fallback;}},{once:true});
+ });
+ showSlide(0);startAutoplay();
+})();
 </script>
 </body></html>
